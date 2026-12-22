@@ -32,7 +32,7 @@ Aplikasi kasir (POS) berbasis PHP 8+ dan MySQL/MariaDB untuk Dilla Dish. Tampila
 
 Basis data lokal saat ini sudah berisi data contoh agar tampilan bisa langsung dicoba:
 
-- Akun: `admin.dilla` / `admin123` (Admin), `kasir.sari` / `kasir123` (Kasir), `kasir.budi` / `kasir123` (Kasir).
+- Akun: `admin.dilla` / `admin123` — Resta Aldilla (Admin), `kasir.sari` / `kasir123` — Sari Wulandari (Kasir), `kasir.budi` / `kasir123` — Budi Santoso (Kasir).
 - 3 kategori, 9 menu, dan beberapa transaksi contoh bertanggal 20–22 Des 2026.
 
 Untuk memulai dari nol: impor ulang `database.sql`, atau kosongkan tabel `pengguna` lalu buka `install.php`.
